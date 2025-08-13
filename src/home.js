@@ -1,5 +1,7 @@
 function homeContent() {
     const contentDiv = document.querySelector("#content");
+    //Reset the page
+    contentDiv.textContent = "";
 
     //Heading
     let heading = document.createElement("div");
