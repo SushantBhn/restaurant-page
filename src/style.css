@@ -72,3 +72,11 @@ p {
 h1 {
     text-align: center;
 }
+
+footer {
+    align-self: flex-end;
+}
+
+ul {
+    list-style-type: none;
+}
