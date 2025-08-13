@@ -4,9 +4,11 @@ function homeContent() {
     contentDiv.textContent = "";
 
     //Heading
-    let heading = document.createElement("div");
+    let headingDiv = document.createElement("div");
+    let heading = document.createElement("h1");
     heading.textContent = "Beary's Breakfast Bar";
-    contentDiv.appendChild(heading);
+    headingDiv.appendChild(heading);
+    contentDiv.appendChild(headingDiv);
 
     //Introduction
     let intro = document.createElement("div");
@@ -20,10 +22,10 @@ function homeContent() {
     contentDiv.appendChild(intro);
 
     //Hours
-    let hours = document.createElement("div");
-    let hoursHeading = document.createElement("p");
+    let hoursDiv = document.createElement("div");
+    let hoursHeading = document.createElement("h3");
     hoursHeading.textContent = "Hours";
-    hours.appendChild(hoursHeading);
+    hoursDiv.appendChild(hoursHeading);
 
     //Weekly Schedule
     const schedule = [
@@ -40,22 +42,22 @@ function homeContent() {
     schedule.forEach((time) => {
         let timeSlot = document.createElement("p");
         timeSlot.textContent = time;
-        hours.appendChild(timeSlot);
+        hoursDiv.appendChild(timeSlot);
     })
 
-    contentDiv.appendChild(hours);
+    contentDiv.appendChild(hoursDiv);
 
     //Location
-    let location = document.createElement("div");
-    let locationHeading = document.createElement("p");
+    let locationDiv = document.createElement("div");
+    let locationHeading = document.createElement("h3");
     locationHeading.textContent = "Location";
-    location.appendChild(locationHeading);
+    locationDiv.appendChild(locationHeading);
 
     let locationString = document.createElement("p");
     locationString.textContent = "123 Forest Drive, Forestville, Maine";
-    location.appendChild(locationString);
+    locationDiv.appendChild(locationString);
 
-    contentDiv.appendChild(location);
+    contentDiv.appendChild(locationDiv);
 
 }
 
